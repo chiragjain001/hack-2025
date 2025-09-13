@@ -250,7 +250,10 @@ const Header = ({
                       </span>
                     </li>
                     <li style={{ textAlign: 'center', margin: '0 5px' }}>
-                      <button
+                        <a
+                        href="https://call-ten-kappa.vercel.app/"
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="nav-icon-button"
                         style={{
                           background: 'rgba(255, 255, 255, 0.1)',
@@ -269,7 +272,8 @@ const Header = ({
                         title="Call/Video Connect"
                       >
                         📞
-                      </button>
+                        </a>
+                      
                       <span style={{ 
                         display: 'block', 
                         marginTop: '3px', 
